@@ -1,0 +1,6 @@
+localhost:443 {
+  tls internal
+  root * C:\Users\ABrun\Documents\git\website\autak.org\oldsite
+  try_files {path} {path}.html
+  file_server
+}
